@@ -1,0 +1,5 @@
+While we always want to assist all users, please realize that the issues being responded to in this repository are meant to be issues found while using the code that is distributed by this repository. General questions on C, C++ or ESP32 programming that don't relate to the projects in this repository are likely going to be better answered elsewhere. On the Internet that are many forums that dedicate themselves to answering C and C++ questions from new beginners to advanced users. For the ESP32 (in general) the very best place to ask questions on generic ESP32 is the ESP32 forum found here:
+
+[https://esp32.com/index.php](https://esp32.com/index.php)
+
+The value of using such a forum is that you are far more likely to find pre-existing answers or receive assistance from a much greater audience than is found here. This repository is usually only patrolled by folks who have interest in only the code/logic/functions found exclusively in this repository.
